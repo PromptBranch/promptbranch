@@ -16,6 +16,23 @@ notes.
 - `@promptbranch/cli` 0.2.7
 - `@promptbranch/mcp` 0.2.9
 
+## [0.8.1] - 2026-12-13
+
+### Security
+
+- Update Electron to 43.9.2 for upstream security fixes, including the
+  mitigation for compromised eMudhra intermediate certificates and fixes for
+  permission requests attributed to the wrong frame or origin.
+- Update the dependencies bundled into the MCP server and CLI to patched
+  releases (zod, the MCP SDK and its HTTP stack), closing memory-exhaustion and
+  request-handling denial-of-service issues.
+
+### Packages
+
+- `@promptbranch/desktop` 0.8.1
+- `@promptbranch/cli` 0.2.9
+- `@promptbranch/mcp` 0.2.10
+
 ## [0.8.0] - 2026-09-28
 
 ### Added
